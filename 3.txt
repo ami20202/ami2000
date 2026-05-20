@@ -1,0 +1,39 @@
+
+<!DOCTYPE HTML>
+<html lang="pl">
+<head>
+	<meta charset="utf-8" />
+	<title>DAISIES</title>
+	<meta name="description" content="Przed Tobą top3 piosenka w kwietniu 2026!" />
+	<meta name="keywords" content="piosenka, muzyka, ranking piosenek, top piosenki, spotify, kwiecień 2026" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+</head>
+
+<body>
+	<h1>"DAISIES" Justin Bieber</h1>
+	
+<body style="background-color:blue"
+<span style="color:white"
+		
+	<br /><br />
+	
+	<a href="index.html" target="_blank" title="powrót do menu">
+	<img src="daisies.jpg" />
+	</a>
+
+	<br /><br />
+	
+
+	<a href="index.html" target="_blank" title="do menu">
+		powrót
+	</a>
+	
+	<br /><br />
+	
+<h2>"Daisies” to piosenka Justin Bieber z albumu Justice (2021).
+
+Krótko: spokojny, romantyczny utwór o miłości i bliskości — opowiada o byciu razem mimo trudności, w ciepłym, emocjonalnym klimacie.</h2>
+	
+
+</body>
+</html>
